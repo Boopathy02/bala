@@ -1,0 +1,39 @@
+# dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# build output
+build
+dist
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# logs
+logs
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# git
+.git
+.gitignore
+
+# docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# tests & coverage
+coverage
+__tests__
+*.spec.js
+*.test.js
